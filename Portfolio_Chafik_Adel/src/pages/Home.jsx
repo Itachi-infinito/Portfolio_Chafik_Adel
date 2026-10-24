@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
 import { projects, PCB_SLUGS } from '../data/projects'
 import heroPcb from '../assets/hero-pcb.svg'
+import { pageTitle } from '../data/seo'
+import { useDocumentTitle } from '../hooks/useDocumentTitle'
 import './Home.css'
 
 const BASE = import.meta.env.BASE_URL
@@ -24,6 +26,7 @@ const specs = [
 ]
 
 const Home = () => {
+  useDocumentTitle(pageTitle('/'))
   return (
     <main className="page home">
       <section className="home-hero">

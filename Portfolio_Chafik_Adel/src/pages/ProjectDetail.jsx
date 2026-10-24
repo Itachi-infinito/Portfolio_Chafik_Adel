@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { useParams, Link, Navigate } from 'react-router-dom'
 import { projects, projectRef } from '../data/projects'
+import { projectMeta, NOT_FOUND_TITLE } from '../data/seo'
+import { useDocumentTitle } from '../hooks/useDocumentTitle'
 import './ProjectDetail.css'
 
 const BASE = import.meta.env.BASE_URL
@@ -29,6 +31,9 @@ const ProjectDetail = () => {
       triggerRef.current?.focus() // le focus revient à la figure ouverte
     }
   }, [selected])
+
+  // Appelé avant la redirection pour garder le même ordre de hooks
+  useDocumentTitle(project ? projectMeta(project).title : NOT_FOUND_TITLE)
 
   if (!project) return <Navigate to="/projects" replace />
 

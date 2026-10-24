@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom'
 import { orderedProjects, projectRef, PCB_SLUGS } from '../data/projects'
+import { pageTitle } from '../data/seo'
+import { useDocumentTitle } from '../hooks/useDocumentTitle'
 import './Projects.css'
 
 const BASE = import.meta.env.BASE_URL
@@ -10,6 +12,7 @@ const groups = [
 ]
 
 const Projects = () => {
+  useDocumentTitle(pageTitle('/projects'))
   return (
     <main className="page projects-page">
       <section className="projects-header">

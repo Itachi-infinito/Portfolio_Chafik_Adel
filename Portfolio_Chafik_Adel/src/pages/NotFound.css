@@ -1,0 +1,10 @@
+/* PAGE INTROUVABLE — même en-tête de section que les autres pages */
+.not-found__section {
+  min-height: calc(100vh - var(--header-h) - 6rem);
+  padding: 80px var(--gutter) 100px;
+}
+
+.not-found__text {
+  margin-bottom: 2rem;
+  font-size: 1.125rem;
+}

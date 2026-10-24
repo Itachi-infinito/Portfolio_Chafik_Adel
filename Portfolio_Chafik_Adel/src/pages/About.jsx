@@ -1,3 +1,5 @@
+import { pageTitle } from '../data/seo'
+import { useDocumentTitle } from '../hooks/useDocumentTitle'
 import './About.css'
 
 const BASE = import.meta.env.BASE_URL
@@ -23,6 +25,7 @@ const education = [
 ]
 
 const About = () => {
+  useDocumentTitle(pageTitle('/about'))
   return (
     <main className="page about-page">
       <section className="about-header">

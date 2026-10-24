@@ -1,0 +1,14 @@
+import { useEffect } from 'react'
+import { useLocation } from 'react-router-dom'
+
+// Remonte en haut de page à chaque changement de route (BrowserRouter garde
+// sinon la position de défilement de la page précédente).
+const ScrollToTop = () => {
+  const { pathname } = useLocation()
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [pathname])
+  return null
+}
+
+export default ScrollToTop

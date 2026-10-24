@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom'
 import { projectRef } from '../data/projects'
+import { pageTitle } from '../data/seo'
+import { useDocumentTitle } from '../hooks/useDocumentTitle'
 import './Experience.css'
 
 // Dates, intitulés et missions alignés sur public/CV_Adel_Chafik.pdf.
@@ -59,6 +61,7 @@ const academics = [
 ]
 
 const Experience = () => {
+  useDocumentTitle(pageTitle('/experience'))
   return (
     <main className="page exp-page">
       <section className="exp-header">

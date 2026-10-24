@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import { pageTitle } from '../data/seo'
+import { useDocumentTitle } from '../hooks/useDocumentTitle'
 import './Contact.css'
 
 const FORMSPREE_ID = 'xwvjlznn'
@@ -19,6 +21,7 @@ const coordinates = [
 const EMPTY_FORM = { prenom: '', nom: '', email: '', sujet: '', message: '' }
 
 const Contact = () => {
+  useDocumentTitle(pageTitle('/contact'))
   const [status, setStatus] = useState('idle')
   const [form, setForm] = useState(EMPTY_FORM)
 
