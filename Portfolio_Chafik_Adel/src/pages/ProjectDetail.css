@@ -119,6 +119,10 @@
   object-fit: contain;
 }
 
+/* Photo très allongée (carte en bande) : toute la largeur, proportions d'origine */
+.detail-figure--wide { grid-column: 1 / -1; }
+.detail-figure--wide .detail-figure__button img { aspect-ratio: auto; }
+
 .detail-figure figcaption,
 .lightbox__figure figcaption {
   margin-top: 0.6rem;
@@ -151,11 +155,10 @@
   max-width: 100%;
   max-height: calc(100vh - 9rem);
   object-fit: contain;
-  border: 1px solid var(--color-bg);
-  background: var(--color-bg);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
 }
-.lightbox__figure figcaption { color: var(--color-bg); }
-.lightbox__figure .detail-figure__num { color: var(--color-bg); }
+.lightbox__figure figcaption { color: var(--color-text-muted); }
 
 .lightbox__close {
   position: absolute;
@@ -163,16 +166,15 @@
   right: var(--gutter);
   width: 2.5rem;
   height: 2.5rem;
-  border: 1px solid var(--color-bg);
-  border-radius: 0;
+  border: 1.5px solid var(--color-accent);
+  border-radius: 50%;
   background: transparent;
-  color: var(--color-bg);
+  color: var(--color-text);
   font-size: 1.6rem;
   line-height: 1;
   cursor: pointer;
 }
-.lightbox__close:hover { background: var(--color-bg); color: var(--color-text); }
-.lightbox__close:focus-visible { outline-color: var(--color-bg); }
+.lightbox__close:hover { background: var(--color-accent); color: var(--color-on-accent); }
 
 /* ≤ 1023px : caractéristiques sous l'en-tête, une seule colonne */
 @media (max-width: 1023px) {

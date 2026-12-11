@@ -79,7 +79,11 @@ export const projects = [
       "Optimisation de l'architecture pour environnement industriel",
       "Focus sur la fiabilité, la consommation et la robustesse",
     ],
-    images: [],
+    coverImage: "images/projects/copperwatch/tracker-carte.jpg",
+    images: [
+      { file: "tracker-carte.jpg", caption: "Carte assemblée, antenne LoRa imprimée à l'extrémité droite", wide: true },
+      { file: "tracker-boitier.jpg", caption: "Carte et batterie dans leur boîtier", wide: true },
+    ],
     links: [],
   },
   {
@@ -100,7 +104,10 @@ export const projects = [
       "Compréhension du rôle du rack dans la chaîne RF 41 MHz",
       "Contribution à l'infrastructure d'un accélérateur médical",
     ],
-    images: [],
+    coverImage: "images/projects/ssm41/ssm41-racks.jpg",
+    images: [
+      { file: "ssm41-racks.jpg", caption: "Racks SSM41 montés en production, capot retiré", wide: true },
+    ],
     links: [],
   },
   {

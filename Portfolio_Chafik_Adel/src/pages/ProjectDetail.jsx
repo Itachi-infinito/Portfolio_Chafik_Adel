@@ -115,7 +115,7 @@ const ProjectDetail = () => {
               <h2 className="detail-section__title">Figures</h2>
               <div className="detail-figures">
                 {project.images.map((img, i) => (
-                  <figure key={img.file} className="detail-figure">
+                  <figure key={img.file} className={`detail-figure${img.wide ? ' detail-figure--wide' : ''}`}>
                     <button
                       type="button"
                       className="detail-figure__button"

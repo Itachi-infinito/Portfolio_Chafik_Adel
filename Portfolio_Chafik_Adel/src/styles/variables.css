@@ -1,38 +1,40 @@
 /*
- * Source unique des tokens du site — charte « Datasheet ».
- * Une couleur dominante (encre) et un seul accent (cuivre, réservé aux liens
- * et éléments actifs) ; le reste en neutres papier.
- * Aucune couleur en dur ailleurs : les teintes transparentes sont dérivées
- * avec color-mix(in srgb, var(--color-…) X%, transparent).
+ * Source unique des tokens du site — charte « Carte électronique ».
+ * Couleur dominante : vernis vert (fonds, surfaces, filets = teintes du même vert).
+ * Couleur d'accent : cuivre (liens, éléments actifs, pastilles).
+ * Texte : sérigraphie blanc cassé. Aucune couleur en dur ailleurs.
+ * Pas de lueur, pas de flou, pas de dégradé.
  */
 :root {
-  /* Couleurs — neutres */
-  --color-bg:            #F6F5F1;  /* papier */
-  --color-bg-alt:        #EFEDE7;
-  --color-surface:       #FBFAF7;
-  --color-surface-alt:   #ECEAE3;
-  --color-border:        #D9D6CE;  /* filet fin */
-  --color-border-strong: #16181D;  /* filet d'encre */
-  --color-text:          #16181D;  /* encre — 16,3:1 sur papier */
-  --color-text-muted:    #5C5F66;  /* 5,9:1 sur papier */
-  --color-on-accent:     #F6F5F1;
+  color-scheme: dark;
 
-  /* Couleur d'accent — cuivre, 4,6:1 sur papier (AA) ; pas de texte cuivre
-     sur --color-surface-alt (4,1:1) */
-  --color-accent: #B4541A;
+  /* Couleurs — vernis (dominante) et neutres */
+  --color-bg:            #0A2E24;  /* vernis */
+  --color-bg-alt:        #08271E;  /* vernis foncé (bandes) */
+  --color-surface:       #0E3D30;
+  --color-surface-alt:   #124A3A;
+  --color-border:        #1E5C49;  /* filet fin */
+  --color-border-strong: #2C7A5E;  /* piste */
+  --color-text:          #F2F0E6;  /* sérigraphie — 12,9:1 sur vernis */
+  --color-text-muted:    #A9C2B6;  /* 7,6:1 sur vernis */
+  --color-on-accent:     #10261F;
 
-  /* Voile de la lightbox (fiche projet) : encre à 92 % */
-  --lightbox-bg: color-mix(in srgb, var(--color-text) 92%, transparent);
+  /* Couleur d'accent — cuivre, 7,0:1 sur vernis, 5,7:1 sur --color-surface */
+  --color-accent: #D9A55B;
+
+  /* Voile de la lightbox (fiche projet) */
+  --lightbox-bg: color-mix(in srgb, var(--color-bg-alt) 96%, transparent);
 
   /* Typographie */
   --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
-  --font-head: var(--font-sans);
+  --font-head: 'Chakra Petch', var(--font-sans);
   --font-body: var(--font-sans);
 
   /* Mise en page */
   --header-h: 64px;
   --gutter:   5vw;
+  --max-w:    1240px;
 
   /* Misc */
   --radius:     14px;
